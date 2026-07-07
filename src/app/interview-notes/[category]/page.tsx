@@ -83,6 +83,26 @@ export default async function InterviewCategoryPage({ params }: PageProps) {
         </Container>
       </div>
 
+      {slug === "sql" && (
+        <Section alt>
+          <Container>
+            <div className="rounded-xl border border-blue-200 bg-blue-50/60 p-6">
+              <h2 className="text-lg font-semibold text-slate-900">PeopleSoft ERD Demo</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
+                See how a main Job Data table relates to Department and Location reference tables in
+                PeopleSoft HCM — useful when writing joins for reporting or integrations.
+              </p>
+              <Link
+                href="/demos/peoplesoft-erd"
+                className="mt-4 inline-flex text-sm font-medium text-blue-600 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-sm"
+              >
+                View PeopleSoft ERD demo →
+              </Link>
+            </div>
+          </Container>
+        </Section>
+      )}
+
       <Section>
         <Container>
           <h2 className="mb-6 text-xl font-semibold text-slate-900">Starter Questions</h2>
